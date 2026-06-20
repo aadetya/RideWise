@@ -283,12 +283,3 @@ Additional demo paths for least-active matching, peak fare, invalid input, and n
 | One driver can have one active ride at a time. | Driver availability is represented as a boolean. |
 | Fare is based on supplied trip distance. | Route calculation is outside the project scope. |
 | Peak pricing is selected explicitly at startup. | No system clock or time-window rules are needed for this version. |
-
-## Generated Files
-
-These folders are generated locally and ignored by Git:
-
-```text
-out/
-target/
-```
